@@ -1,0 +1,23 @@
+@font-face {
+  font-family: 'Hanken Grotesk';
+  src: url('/fonts/HankenGrotesk-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900; /* 可变字体，支持100-900字重 */
+  font-style: normal;
+  font-display: swap; /* 优化字体加载体验 */
+}
+
+@font-face {
+  font-family: 'Hanken Grotesk';
+  src: url('/fonts/HankenGrotesk-Italic-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* 全局字体设置 */
+body {
+  font-family: 'Hanken Grotesk', sans-serif;
+  font-weight: 500; /* 默认中等字重 */
+  font-size: 18px;
+  line-height: 1.5;
+}
